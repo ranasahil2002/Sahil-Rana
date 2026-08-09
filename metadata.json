@@ -1,0 +1,6 @@
+{
+  "name": "CareRoute",
+  "description": "AI-Powered Canadian Primary Care Access & Triage App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
